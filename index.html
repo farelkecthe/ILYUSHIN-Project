@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ILYUSHIN Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- LOGIN PAGE -->
+  <div id="loginPage">
+    <div class="logo">
+      <img src="https://img1.pixhost.to/images/8356/636462493_rozxvynxy.jpg" alt="Logo">
+    </div>
+    <h1>𝗜𝗟𝗬𝗨𝗦𝗛𝗜𝗡 𝗣𝗿𝗼𝗷𝗲𝗰𝘁</h1>
+    <p>By @Farel</p>
+    <div class="login-box">
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button id="loginBtn" onclick="login()">LOGIN</button>
+    </div>
+  </div>
+
+  <!-- DASHBOARD PAGE -->
+  <div id="dashboardPage" style="display: none; flex-direction: row;">
+    <div id="sidebar"></div>
+    <div style="flex:1; padding:20px;">
+      <h2>Selamat Datang!</h2>
+      <p id="rankInfo"></p>
+    </div>
+  </div>
+
+  <!-- Overlay Error -->
+  <div id="overlay">
+    <h3 id="errorMsg">Error</h3>
+    <button onclick="closeError()">Tutup</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
